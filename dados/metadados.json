@@ -1,0 +1,32 @@
+{
+  "data_obtencao": "2026-11-22",
+  "fontes": {
+    "despesas": "https://www.senado.leg.br/transparencia/LAI/verba/despesa_ceaps_{ano}.csv",
+    "senadores": "https://legis.senado.leg.br/dadosabertos/senador/lista/legislatura/{leg}"
+  },
+  "ultima_atualizacao_fonte": {
+    "2023": "22/11/2026 02:01",
+    "2024": "22/11/2026 02:02",
+    "2025": "22/11/2026 02:02",
+    "2026": "22/11/2026 02:03"
+  },
+  "linhas": {
+    "2023": 18822,
+    "2024": 21453,
+    "2025": 23866,
+    "2026": 17217
+  },
+  "pseudonimizacao": {
+    "linhas_pf": 1273,
+    "pessoas_pf": 93,
+    "texto_fornecedor": 423,
+    "texto_detalhamento": 32,
+    "texto_documento": 1
+  },
+  "sha256_fonte": {
+    "despesa_ceaps_2023.csv": "a953413a62b81a1bac6e30124696312c14c7b13fb182643d22bd53e509ef45b3",
+    "despesa_ceaps_2024.csv": "7890ba52979098016d086a242d8f674de2e7f9284db76990fce7aa1d892bf4ec",
+    "despesa_ceaps_2025.csv": "03e2de457bed34a0f068e7872518aa44b82be928cda45c9d2db0dd4bcefc9230",
+    "despesa_ceaps_2026.csv": "2580a5d128743351694bcd78f4b53cc5d2febfaec3ce521c863bcee627d72784"
+  }
+}
